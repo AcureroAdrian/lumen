@@ -7,6 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.14](https://github.com/lucid-softworks/lumen/compare/v0.1.13...v0.1.14) - 2026-12-24
+
+### Fixed
+
+- *(engine)* box primitive with-statement receivers ([#1107](https://github.com/lucid-softworks/lumen/pull/1107))
+- *(intl)* report Arabic and Hindi locale numbering preferences ([#1106](https://github.com/lucid-softworks/lumen/pull/1106))
+- *(intl)* validate Temporal era fields before resolving identifiers ([#1104](https://github.com/lucid-softworks/lumen/pull/1104))
+- *(intl)* use contextual ListFormat conjunctions ([#1103](https://github.com/lucid-softworks/lumen/pull/1103))
+- *(engine)* handle large array-like lengths in Array.prototype.at ([#1092](https://github.com/lucid-softworks/lumen/pull/1092))
+- *(cli)* show source locations and stack frames for file errors ([#1102](https://github.com/lucid-softworks/lumen/pull/1102))
+- *(intl)* resolve Intl.Locale text direction from the script ([#1099](https://github.com/lucid-softworks/lumen/pull/1099))
+- *(engine)* read property descriptors before defining on a proxy ([#1098](https://github.com/lucid-softworks/lumen/pull/1098))
+- *(engine)* check the receiver kind in Map and Set iterator next ([#1097](https://github.com/lucid-softworks/lumen/pull/1097))
+- *(engine)* accept radix literals wider than 64 bits ([#1081](https://github.com/lucid-softworks/lumen/pull/1081))
+- *(engine)* convert Reflect.getOwnPropertyDescriptor's key once ([#1080](https://github.com/lucid-softworks/lumen/pull/1080))
+- *(intl)* format compact notation from CLDR patterns ([#1011](https://github.com/lucid-softworks/lumen/pull/1011))
+- *(engine)* grow SharedArrayBuffer memory with its byte length ([#1010](https://github.com/lucid-softworks/lumen/pull/1010))
+- *(intl)* format narrow English weekdays as a single letter ([#1095](https://github.com/lucid-softworks/lumen/pull/1095))
+
+### Performance
+
+- *(jit)* accelerate numeric loops over typed arrays and dense maps on x64 ([#1105](https://github.com/lucid-softworks/lumen/pull/1105))
+
 ## [0.1.13](https://github.com/lucid-softworks/lumen/compare/v0.1.12...v0.1.13) - 2026-12-23
 
 ### Added
